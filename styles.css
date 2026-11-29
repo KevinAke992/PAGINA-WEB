@@ -1,0 +1,325 @@
+/* 1. REGISTRO DE TU TIPOGRAFÍA CLASH DISPLAY VARIABLE */
+@font-face {
+  font-family: 'Clash Display';
+  src: url('fonts/Clash Display Variable.woff2') format('woff2');
+  font-weight: 200 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Desplazamiento suave al hacer clic en el menú */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Reseteo básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 2. ESTILOS GENERALES Y TIPOGRAFÍA */
+body {
+  background-color: #f6f6f8;
+  color: #111111;
+  font-family: 'Clash Display', Arial, sans-serif;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+/* --- BARRA DE NAVEGACIÓN --- */
+.navbar {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 40px 60px;
+  width: 100%;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.nav-links ul {
+  list-style: none;
+  display: flex;
+  gap: 36px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #111111;
+  font-size: 20px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #38bdf8;
+}
+
+/* --- SECCIÓN PRINCIPAL (TUS AJUSTES CONSERVADOS) --- */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-top: 30px;
+}
+
+.hero-title {
+  font-family: 'Clash Display', sans-serif;
+  font-size: clamp(120px, 5.5vw, 68px);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -1px;
+  margin-bottom: 20px;
+}
+
+/* Contenedor de los lentes y el texto lateral */
+.producto-contenedor {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 500px;
+  padding: 0 20px;
+  margin-top: -90px;
+}
+
+/* Imagen fluida en computadora y celular */
+.producto-imagen {
+  width: clamp(280px, 55vw, 1000px);
+  max-width: 500%;
+  height: auto;
+  display: block;
+}
+
+.producto-subtexto {
+  position: absolute;
+  right: 40px;
+  top: 42%;
+  text-align: left;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.25;
+  color: #111111;
+}
+
+
+
+
+
+
+
+
+
+
+/* --- NUEVAS SECCIONES (PRODUCTOS, SOFTWARE, CONTACTO) --- */
+.seccion-bloque {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 100px 40px;
+  border-top: 1px solid #e2e2e8;
+}
+
+.seccion-header {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 60px auto;
+}
+
+.etiqueta {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #555555;
+  margin-bottom: 12px;
+}
+
+.seccion-header h2 {
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 500;
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+
+.seccion-header p {
+  font-size: 18px;
+  color: #444444;
+}
+
+/* Tarjetas de Productos */
+.grid-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 36px 28px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card h3 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.card p {
+  font-size: 16px;
+  color: #444444;
+  margin-bottom: 24px;
+}
+
+.card-detalle {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111111;
+}
+
+/* Bloques de Software */
+.software-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.software-item {
+  padding: 28px;
+  border-left: 2px solid #111111;
+}
+
+.software-item h3 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.software-item p {
+  font-size: 16px;
+  color: #444444;
+}
+
+/* Formulario de Contacto */
+.contacto-form {
+  max-width: 550px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contacto-form input,
+.contacto-form textarea {
+  width: 100%;
+  padding: 16px 20px;
+  border: 1px solid #d4d4dc;
+  border-radius: 12px;
+  background-color: #ffffff;
+  font-family: 'Clash Display', Arial, sans-serif;
+  font-size: 16px;
+  color: #111111;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.contacto-form input:focus,
+.contacto-form textarea:focus {
+  border-color: #111111;
+}
+
+.btn-enviar {
+  padding: 16px 32px;
+  background-color: #111111;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  font-family: 'Clash Display', Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-enviar:hover {
+  background-color: #333333;
+}
+
+/* Pie de página */
+.footer {
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 14px;
+  color: #666666;
+  border-top: 1px solid #e2e2e8;
+}
+
+/* --- ADAPTACIÓN RESPONSIVE PARA CELULARES --- */
+@media (max-width: 768px) {
+  .navbar {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    text-align: center;
+    padding: 25px 20px;
+  }
+
+  .nav-links ul {
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .nav-spacer {
+    display: none;
+  }
+
+  .hero-title {
+    font-size: clamp(40px, 9vw, 80px);
+    padding: 0 15px;
+    margin-bottom: 15px;
+  }
+
+  .producto-contenedor {
+    flex-direction: column;
+    margin-top: -25px;
+  }
+
+  .producto-imagen {
+    width: 85%;
+    max-width:900px;
+  }
+
+  .producto-subtexto {
+    position: static;
+    text-align: center;
+    margin-top: 16px;
+    font-size: 16px;
+  }
+
+  .seccion-bloque {
+    padding: 70px 20px;
+  }
+
+  .grid-cards,
+  .software-grid {
+    grid-template-columns: 1fr;
+  }
+}
